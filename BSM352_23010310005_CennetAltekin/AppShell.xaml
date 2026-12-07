@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="BSM352_23010310005_CennetAltekin.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:BSM352_23010310005_CennetAltekin"
+    
+    Shell.FlyoutBehavior="Flyout"
+    Shell.BackgroundColor="#F8FAFC"
+    Shell.ForegroundColor="#1E3A8A"
+    Shell.TitleColor="#1E3A8A"
+    Shell.FlyoutBackgroundColor="#F8FAFC"
+    Title="BSM352_23010310005_CennetAltekin">
+
+    <FlyoutItem Title="Ana Sayfa">
+        <ShellContent ContentTemplate="{DataTemplate local:MainPage}" Route="MainPage" />
+    </FlyoutItem>
+    <FlyoutItem Title="Kredi Hesaplama">
+        <ShellContent ContentTemplate="{DataTemplate local:KrediPage}" Route="KrediPage" />
+    </FlyoutItem>
+    <FlyoutItem Title="Vücut Kitle İndeksi">
+        <ShellContent ContentTemplate="{DataTemplate local:VkiPage}" Route="VkiPage" />
+    </FlyoutItem>
+    <FlyoutItem Title="Renk Seçimi">
+        <ShellContent ContentTemplate="{DataTemplate local:RenkPage}" Route="RenkPge" />
+    </FlyoutItem>
+
+
+</Shell>

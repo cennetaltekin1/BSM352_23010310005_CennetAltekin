@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BSM352_23010310005_CennetAltekin.VkiPage"
+             Title="Vücut Kitle İndeksi"
+             BackgroundColor="#F1F5F9">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="20">
+
+            <Border StrokeShape="RoundRectangle 20"
+                    BackgroundColor="White"
+                    Stroke="#E2E8F0"
+                    StrokeThickness="1"
+                    Padding="22">
+                <VerticalStackLayout Spacing="22">
+
+                    <Label Text="Ölçüm Değerleri"
+                           FontSize="18"
+                           FontAttributes="Bold"
+                           TextColor="#1E3A8A" />
+
+                    <VerticalStackLayout Spacing="8">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Label Grid.Column="0" Text="Kilonuz (kg)" FontSize="15" TextColor="#334155" VerticalOptions="Center" />
+                            <Border Grid.Column="1" StrokeShape="RoundRectangle 8" BackgroundColor="#DBEAFE" StrokeThickness="0" Padding="10,4">
+                                <Label x:Name="lblKilo" Text="70.0 kg" FontSize="15" FontAttributes="Bold" TextColor="#1E40AF" />
+                            </Border>
+                        </Grid>
+
+                        <Slider x:Name="sliderKilo"
+                                Minimum="30"
+                                Maximum="200"
+                                Value="70"
+                                MinimumTrackColor="#1E3A8A"
+                                ThumbColor="#1E3A8A"
+                                ValueChanged="Slider_ValueChanged" />
+                    </VerticalStackLayout>
+
+                    <BoxView HeightRequest="1" Color="#E2E8F0" />
+
+                    <VerticalStackLayout Spacing="8">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Label Grid.Column="0" Text="Boyunuz (cm)" FontSize="15" TextColor="#334155" VerticalOptions="Center" />
+                            <Border Grid.Column="1" StrokeShape="RoundRectangle 8" BackgroundColor="#CCFBF1" StrokeThickness="0" Padding="10,4">
+                                <Label x:Name="lblBoy" Text="170 cm" FontSize="15" FontAttributes="Bold" TextColor="#0F766E" />
+                            </Border>
+                        </Grid>
+
+                        <Slider x:Name="sliderBoy"
+                                Minimum="100"
+                                Maximum="220"
+                                Value="170"
+                                MinimumTrackColor="#0D9488"
+                                ThumbColor="#0D9488"
+                                ValueChanged="Slider_ValueChanged" />
+                    </VerticalStackLayout>
+
+                </VerticalStackLayout>
+            </Border>
+
+            <Border x:Name="borderSonuc"
+                    StrokeShape="RoundRectangle 20"
+                    BackgroundColor="#ECFDF5"
+                    Stroke="#A7F3D0"
+                    StrokeThickness="1"
+                    Padding="24">
+                <VerticalStackLayout Spacing="10" HorizontalOptions="Center">
+
+                    <Label Text="VÜCUT KİTLE İNDEKSİNİZ"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           TextColor="#64748B"
+                           HorizontalOptions="Center" />
+
+                    <Label x:Name="lblVkiDeger"
+                           Text="24.22"
+                           FontSize="42"
+                           FontAttributes="Bold"
+                           TextColor="#059669"
+                           HorizontalOptions="Center" />
+
+                    <Label x:Name="lblVkiDurum"
+                           Text="Normal Kilolu"
+                           FontSize="18"
+                           FontAttributes="Bold"
+                           TextColor="#047857"
+                           HorizontalTextAlignment="Center" />
+
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

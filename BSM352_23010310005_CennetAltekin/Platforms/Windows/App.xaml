@@ -1,0 +1,8 @@
+﻿<maui:MauiWinUIApplication
+    x:Class="BSM352_23010310005_CennetAltekin.WinUI.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:maui="using:Microsoft.Maui"
+    xmlns:local="using:BSM352_23010310005_CennetAltekin.WinUI">
+
+</maui:MauiWinUIApplication>

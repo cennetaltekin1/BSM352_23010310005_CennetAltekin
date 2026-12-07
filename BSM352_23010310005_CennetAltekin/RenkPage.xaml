@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BSM352_23010310005_CennetAltekin.RenkPage"
+             BackgroundColor="#4E8ED4"
+             x:Name="sayfaRenk"
+             Title="Renk Seçici">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="20" VerticalOptions="Center">
+            <Border StrokeShape="RoundRectangle 24"
+                    BackgroundColor="White"
+                    Stroke="#E2E8F0"
+                    StrokeThickness="1"
+                    Padding="22">
+                <Border.Shadow>
+                    <Shadow Brush="#30000000" Offset="0,8" Radius="16" />
+                </Border.Shadow>
+                <VerticalStackLayout Spacing="18">
+
+                    <Label Text="RGB Renk Oluşturucu"
+                           FontSize="20"
+                           FontAttributes="Bold"
+                           TextColor="#0F172A"
+                           HorizontalOptions="Center" />
+
+                    <VerticalStackLayout Spacing="4">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Label Grid.Column="0" Text="Kırmızı (Red)" FontSize="14" FontAttributes="Bold" TextColor="#DC2626" />
+                            <Label Grid.Column="1" x:Name="lblRed" Text="78" FontSize="14" FontAttributes="Bold" TextColor="#DC2626" />
+                        </Grid>
+                        <Slider x:Name="sliderRed"
+                                Minimum="0"
+                                Maximum="255"
+                                Value="78"
+                                MinimumTrackColor="#EF4444"
+                                ThumbColor="#DC2626"
+                                ValueChanged="RenkSlider_ValueChanged" />
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout Spacing="4">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Label Grid.Column="0" Text="Yeşil (Green)" FontSize="14" FontAttributes="Bold" TextColor="#16A34A" />
+                            <Label Grid.Column="1" x:Name="lblGreen" Text="142" FontSize="14" FontAttributes="Bold" TextColor="#16A34A" />
+                        </Grid>
+                        <Slider x:Name="sliderGreen"
+                                Minimum="0"
+                                Maximum="255"
+                                Value="142"
+                                MinimumTrackColor="#22C55E"
+                                ThumbColor="#16A34A"
+                                ValueChanged="RenkSlider_ValueChanged" />
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout Spacing="4">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Label Grid.Column="0" Text="Mavi (Blue)" FontSize="14" FontAttributes="Bold" TextColor="#2563EB" />
+                            <Label Grid.Column="1" x:Name="lblBlue" Text="212" FontSize="14" FontAttributes="Bold" TextColor="#2563EB" />
+                        </Grid>
+                        <Slider x:Name="sliderBlue"
+                                Minimum="0"
+                                Maximum="255"
+                                Value="212"
+                                MinimumTrackColor="#3B82F6"
+                                ThumbColor="#2563EB"
+                                ValueChanged="RenkSlider_ValueChanged" />
+                    </VerticalStackLayout>
+
+                    <Border StrokeShape="RoundRectangle 12"
+                            BackgroundColor="#F8FAFC"
+                            Stroke="#CBD5E1"
+                            StrokeThickness="1"
+                            Padding="14">
+                        <Label x:Name="lblHexKod"
+                               Text="#4E8ED4"
+                               FontSize="22"
+                               FontAttributes="Bold"
+                               TextColor="#0F172A"
+                               HorizontalOptions="Center" />
+                    </Border>
+                    
+                    
+                    <Grid ColumnDefinitions="*,*" ColumnSpacing="12">
+                        <Button Grid.Column="0"
+                                Text="Kopyala"
+                                BackgroundColor="#0D9488"
+                                TextColor="White"
+                                FontSize="15"
+                                FontAttributes="Bold"
+                                CornerRadius="12"
+                                HeightRequest="48"
+                                Clicked="BtnKopyala_Clicked" />
+
+                        <Button Grid.Column="1"
+                                Text="Rastgele Renk"
+                                BackgroundColor="#1E3A8A"
+                                TextColor="White"
+                                FontSize="15"
+                                FontAttributes="Bold"
+                                CornerRadius="12"
+                                HeightRequest="48"
+                                Clicked="BtnRastgele_Clicked" />
+                    </Grid>
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+                        
+                        
+                    
+                    
+                    
+                    
+                    
+                    
+                
+            
+    
+
+    

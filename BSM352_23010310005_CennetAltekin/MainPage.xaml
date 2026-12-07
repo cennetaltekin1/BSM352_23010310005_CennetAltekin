@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BSM352_23010310005_CennetAltekin.MainPage"
+             Title="Ana Sayfa"
+             BackgroundColor="#F1F5F9">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="24" VerticalOptions="Center">
+            <Border StrokeShape="RoundRectangle 24"
+                    BackgroundColor="White"
+                    Stroke="#E2E8F0"
+                    StrokeThickness="1"
+                    Padding="28">
+                <Border.Shadow>
+                    <Shadow Brush="#15000000" Offset="0,6" Radius="12" />
+                </Border.Shadow>
+                <VerticalStackLayout Spacing="14" HorizontalOptions="Center">
+                    <Border StrokeShape="Ellipse"
+                            WidthRequest="160"
+                            HeightRequest="160"
+                            Stroke="#1E3A8A"
+                            StrokeThickness="4"
+                            Padding="0"
+                            HorizontalOptions="Center">
+                        <Image Source="profil.jpg"
+                               Aspect="AspectFill"
+                               WidthRequest="152"
+                               HeightRequest="152">
+                            <Image.Clip>
+                                <EllipseGeometry Center="76,76" RadiusX="76" RadiusY="76" />
+                            </Image.Clip>
+                        </Image>
+                    </Border>
+                    
+
+                    <Label Text="CENNET ALTEKİN"
+                           FontSize="24"
+                           FontAttributes="Bold"
+                           TextColor="#0F172A"
+                           HorizontalOptions="Center"
+                           Margin="0,6,0,0" />
+
+                    <Border StrokeShape="RoundRectangle 12"
+                            BackgroundColor="#DBEAFE"
+                            StrokeThickness="0"
+                            Padding="14,6"
+                            HorizontalOptions="Center">
+                        <Label Text="Öğrenci No: 23010310005"
+                               FontSize="14"
+                               FontAttributes="Bold"
+                               TextColor="#1E40AF" />
+                    </Border>
+                    <BoxView HeightRequest="1"
+                             BackgroundColor="#E2E8F0"
+                             Margin="0,6" />
+                    <Label Text="Bartın Üniversitesi"
+                           FontSize="16"
+                           FontAttributes="Bold"
+                           TextColor="#334155"
+                           HorizontalOptions="Center" />
+
+                    <Label Text="Mühendislik,Mimarlık ve Tasarım Fakültesi&#10;Bilgisayar Mühendisliği Bölümü"
+                           FontSize="14"
+                           TextColor="#64748B"
+                           HorizontalTextAlignment="Center" />
+                </VerticalStackLayout>
+
+            </Border>
+
+            <Border StrokeShape="RoundRectangle 16"
+                    BackgroundColor="#1E3A8A"
+                    StrokeThickness="0"
+                    Padding="14">
+                <VerticalStackLayout Spacing="4">
+
+                    <Label Text="BSM352 - Görsel Programlama | Ödev 2"
+                           FontSize="14"
+                           FontAttributes="Bold"
+                           TextColor="White"
+                           HorizontalOptions="Center" />
+                    <Label Text="Sol üstteki menüden hesaplama araçlarına geçiş yapabilirsiniz."
+                           FontSize="12"
+                           TextColor="#BFDBFE"
+                           HorizontalTextAlignment="Center" />
+
+                </VerticalStackLayout>
+            </Border>
+        </VerticalStackLayout>
+
+    </ScrollView>
+</ContentPage>
+    
+    
